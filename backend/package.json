@@ -1,0 +1,27 @@
+{
+  "name": "spa-solicitudes-backend",
+  "version": "1.0.0",
+  "description": "Backend del proyecto SPA de Solicitudes Web",
+  "main": "server.js",
+  "scripts": {
+    "start": "cross-env NODE_ENV=development node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "dotenv": "^17.4.2",
+    "express": "^4.22.1",
+    "express-rate-limit": "^8.6.2",
+    "express-session": "^1.19.0",
+    "express-validator": "^7.3.2",
+    "helmet": "^8.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "morgan": "^1.11.0",
+    "pg": "^8.22.0",
+    "xml2js": "^0.6.2",
+    "xmlbuilder2": "^4.0.3"
+  },
+  "devDependencies": {
+    "cross-env": "^10.1.0"
+  }
+}

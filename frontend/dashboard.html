@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+
+<div class="container">
+
+  <header class="header">
+    <span id="bienvenida" class="bienvenida"></span>
+    <button id="btnLogout" class="btn-logout">Cerrar sesión</button>
+  </header>
+
+  <nav class="menu">
+    <a id="btnFormulario" class="menu-btn active">Formulario</a>
+    <a id="btnHistorial"  class="menu-btn">Historial</a>
+    <a id="btnUsuarios"   class="menu-btn">Usuarios</a>
+  </nav>
+
+  <!-- VISTA FORMULARIO -->
+  <section id="vistaFormulario">
+    <h1>FORMULARIO</h1>
+    <form id="formulario" class="form-card">
+      <div class="row">
+        <div class="input-group">
+          <input type="text" id="nombre" placeholder=" " required>
+          <label>Nombre</label>
+        </div>
+        <div class="input-group">
+          <input type="text" id="apellido" placeholder=" " required>
+          <label>Apellido</label>
+        </div>
+      </div>
+      <div class="input-group">
+        <input type="email" id="correo" placeholder=" " required>
+        <label>Correo</label>
+      </div>
+      <div class="input-group">
+        <textarea id="mensaje" placeholder=" " required></textarea>
+        <label>Mensaje</label>
+      </div>
+      <button type="submit" class="btn">Enviar</button>
+    </form>
+
+    <div class="formato-card">
+      <h2>FORMATO DE COMUNICACIÓN</h2>
+      <div class="formato-fila">
+        <label>Enviar datos como:</label>
+        <select id="formatoEnvio">
+          <option value="json">JSON</option>
+          <option value="xml">XML</option>
+        </select>
+      </div>
+      <div class="formato-fila">
+        <label>Recibir respuesta como:</label>
+        <select id="formatoRespuesta">
+          <option value="json">JSON</option>
+          <option value="xml">XML</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="respuesta-card">
+      <h2>RESPUESTA DEL SERVIDOR</h2>
+      <div id="respuesta"></div>
+    </div>
+  </section>
+
+  <!-- VISTA HISTORIAL -->
+  <section id="vistaHistorial" class="oculto">
+    <h1>HISTORIAL DE SOLICITUDES</h1>
+    <div class="historial-section">
+      <div class="filtros">
+        <input type="text" id="filtroNombre" placeholder="Filtrar por nombre">
+        <input type="text" id="filtroCorreo" placeholder="Filtrar por correo">
+      </div>
+      <div class="historial-container">
+        <div id="historial"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VISTA USUARIOS -->
+  <section id="vistaUsuarios" class="oculto">
+    <h1>GESTIÓN DE USUARIOS</h1>
+
+    <form id="formUsuario" class="form-card">
+      <h2>CREAR USUARIO</h2>
+      <div class="input-group">
+        <input type="text" id="nuevoUsuario" placeholder=" " required>
+        <label>Nombre de usuario</label>
+      </div>
+      <div class="input-group">
+        <input type="password" id="nuevaPassword" placeholder=" " required>
+        <label>Contraseña</label>
+      </div>
+      <div id="mensajeUsuario" class="mensaje-usuario"></div>
+      <button type="submit" class="btn">Crear usuario</button>
+    </form>
+
+    <div class="usuarios-lista-card">
+      <h2>USUARIOS REGISTRADOS</h2>
+      <div id="listaUsuarios"></div>
+    </div>
+  </section>
+
+</div>
+
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
